@@ -1,0 +1,130 @@
+{
+  "projectType": "cli-tool",
+  "projectName": "Varlock",
+  "projectDescription": "AI-safe .env files with schemas for agents and secrets for humans",
+  "theme": "aspen",
+  "primaryColor": "#b5292a",
+  "lightColor": "#dc949c",
+  "darkColor": "#ddd2d2",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "getting-started/introduction",
+              "getting-started/installation",
+              "getting-started/usage",
+              "getting-started/migration",
+              "getting-started/wrapping-up"
+            ]
+          },
+          {
+            "group": "@env-spec",
+            "pages": [
+              "env-spec/overview",
+              "env-spec/reference",
+              "env-spec/best-practices",
+              "env-spec/vs-code-ext"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/ai-tools",
+              "guides/schema",
+              "guides/secrets",
+              "guides/environments",
+              "guides/plugins",
+              "guides/docker",
+              "guides/import",
+              "guides/mcp",
+              "guides/migrate-from-dotenv",
+              "guides/telemetry"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/overview",
+              "integrations/javascript",
+              "integrations/nextjs",
+              "integrations/astro",
+              "integrations/vite",
+              "integrations/bun",
+              "integrations/esbuild",
+              "integrations/cloudflare",
+              "integrations/github-action",
+              "integrations/other-languages"
+            ]
+          },
+          {
+            "group": "Plugins",
+            "pages": [
+              "plugins/overview",
+              "plugins/1password",
+              "plugins/aws-secrets",
+              "plugins/azure-key-vault",
+              "plugins/bitwarden",
+              "plugins/google-secret-manager",
+              "plugins/infisical",
+              "plugins/pass"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "CLI Reference",
+        "groups": [
+          {
+            "group": "CLI Commands",
+            "pages": [
+              "reference/cli-commands"
+            ]
+          },
+          {
+            "group": "Schema Reference",
+            "pages": [
+              "reference/root-decorators",
+              "reference/item-decorators",
+              "reference/data-types",
+              "reference/functions",
+              "reference/builtin-variables"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "AI-safe config with schema-based environment variable management",
+    "Proactive leak scanning with varlock scan and git hooks",
+    "Runtime protection with log redaction and leak prevention",
+    "Validation, coercion, and type safety with IntelliSense",
+    "Multi-environment management with auto .env.* loading",
+    "Plugin system for secret managers (1Password, AWS, Azure, GCP, Bitwarden, Infisical)",
+    "@env-spec DSL for declarative config using decorator comments",
+    "Drop-in integrations for JavaScript frameworks (Next.js, Astro, Vite)"
+  ],
+  "publicApiSurface": [
+    "varlock init - Initialize varlock in a project",
+    "varlock load - Validate and load environment variables",
+    "varlock run - Execute commands with loaded environment",
+    "varlock scan - Scan for leaked secrets in code",
+    "varlock printenv - Print resolved environment variables",
+    "varlock typegen - Generate TypeScript types for env vars",
+    "load() - Programmatic API to load environment",
+    "ENV - Runtime access to validated environment variables",
+    "patchGlobalConsole() - Enable log redaction",
+    "patchGlobalResponse() - Enable response leak prevention",
+    "getBuildTimeReplacements() - Get env vars for build-time replacement",
+    "@plugin decorator - Load varlock plugins",
+    "@type decorator - Define variable types",
+    "@required decorator - Mark variables as required",
+    "@sensitive decorator - Mark variables as sensitive",
+    "op() function - 1Password secret reference",
+    "forEnv() function - Conditional values per environment"
+  ]
+}
